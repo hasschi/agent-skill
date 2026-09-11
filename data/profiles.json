@@ -1,0 +1,37 @@
+{
+  "default": {
+    "id": "default",
+    "name": "預設標準情境",
+    "description": "系統預設配置，包含所有已接管與自訂核心技能",
+    "isDefault": true,
+    "skills": [
+      {
+        "skillId": "local_imported__my-legacy-tool"
+      }
+    ],
+    "createdAt": "2026-09-11T06:42:54.939Z",
+    "updatedAt": "2026-09-11T06:42:54.940Z"
+  },
+  "coding": {
+    "id": "coding",
+    "name": "全端開發專用",
+    "description": "精準專注於程式撰寫、重構與除錯的技能情境",
+    "isDefault": false,
+    "skills": [],
+    "createdAt": "2026-09-11T06:42:54.940Z",
+    "updatedAt": "2026-09-11T06:42:54.940Z"
+  },
+  "-------9833": {
+    "id": "-------9833",
+    "name": "測試切換情境",
+    "description": "測試切換情境與 Alias 別名",
+    "skills": [
+      {
+        "alias": "super-legacy",
+        "skillId": "local_imported__my-legacy-tool"
+      }
+    ],
+    "createdAt": "2026-09-11T06:44:29.833Z",
+    "updatedAt": "2026-09-11T06:44:29.833Z"
+  }
+}

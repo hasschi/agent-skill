@@ -1,0 +1,23 @@
+{
+  "gemini-global": {
+    "id": "gemini-global",
+    "name": "Antigravity / Gemini 全局 Skills",
+    "targetPath": "C:\\Users\\shihwei.huang.GIGABYTE\\.gemini\\skills",
+    "activeProfileId": "default",
+    "lastSyncedAt": null
+  },
+  "workspace-local": {
+    "id": "workspace-local",
+    "name": "目前專案工作區 Skills (.agents)",
+    "targetPath": "D:\\Work\\project\\agent-skill\\.agents\\skills",
+    "activeProfileId": null,
+    "lastSyncedAt": null
+  },
+  "test-env": {
+    "id": "test-env",
+    "name": "測試目標環境",
+    "targetPath": "d:\\Work\\project\\agent-skill\\test-target",
+    "activeProfileId": "-------9833",
+    "lastSyncedAt": "2026-09-11T06:44:29.856Z"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "agent-skill",
+  "version": "1.0.0",
+  "description": "總之就是收錄各種AI Agent的技能",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node server/index.ts",
+    "server": "ts-node server/index.ts",
+    "build:ui": "npm --prefix frontend run build",
+    "dev:ui": "npm --prefix frontend run dev",
+    "sync": "ts-node scripts/sync-skills.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "cors": "^2.8.6",
+    "date-fns": "^4.1.0",
+    "express": "^5.2.1",
+    "fs-extra": "^11.3.4"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^25.5.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  }
+}
